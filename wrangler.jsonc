@@ -1,0 +1,24 @@
+{
+  "name": "test-examen-blanc-2-ue29",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-12-07",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "vars": {
+    "ASSET_HASHES": {
+      "/index.html": "3db39a8333c2f1edb336e20bcd8c4f93cdcd6219e359d960759b9bce34143e43",
+      "/static/style.css": "35f3298c8b286f6ff854d2be7cc5c97aac587e5098c1b5e0b2cd56445d224b65",
+      "/static/app.js": "aeade7923a974a3b5f869b950c219681dfe1308d8d7b9b778019c3604119acad"
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ue29-examen-blanc-2",
+      "database_id": "REMPLACER_PAR_ID_D1"
+    }
+  ]
+}

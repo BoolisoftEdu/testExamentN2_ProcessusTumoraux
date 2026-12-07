@@ -1,0 +1,1150 @@
+[
+  {
+    "id": 1,
+    "type": "QCS",
+    "text": "Concernant l’épidémiologie du cancer du poumon en France, quelle proposition est vraie ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Le cancer du poumon est le 1er cancer incident chez l’homme."
+      },
+      {
+        "key": "B",
+        "text": "Le cancer du poumon est le 2ᵉ cancer incident chez l’homme."
+      },
+      {
+        "key": "C",
+        "text": "Le cancer du poumon est le 5ᵉ cancer incident chez la femme."
+      },
+      {
+        "key": "D",
+        "text": "Le cancer du poumon touche exclusivement les hommes."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Le cancer du poumon est le 2ᵉ cancer incident chez l’homme."
+  },
+  {
+    "id": 2,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes concernant la mortalité liée au cancer du poumon, laquelle est vraie ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Le cancer du poumon était responsable de 15 000 décès en 2018."
+      },
+      {
+        "key": "B",
+        "text": "L’âge moyen au décès est de 75 ans chez l’homme et la femme."
+      },
+      {
+        "key": "C",
+        "text": "Le cancer du poumon est le 1er cancer par mortalité chez l’homme."
+      },
+      {
+        "key": "D",
+        "text": "Le cancer du poumon est le 4ᵉ cancer par mortalité chez la femme."
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : C. Le cancer du poumon est le 1er cancer par mortalité chez l’homme."
+  },
+  {
+    "id": 3,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes concernant le cancer du poumon, laquelle est vraie ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Le système TNM permet uniquement de confirmer le diagnostic histologique du cancer pulmonaire."
+      },
+      {
+        "key": "B",
+        "text": "La lettre « M » du système TNM correspond à l’atteinte des ganglions lymphatiques."
+      },
+      {
+        "key": "C",
+        "text": "Environ 70 % des cancers pulmonaires sont diagnostiqués au stade métastatique."
+      },
+      {
+        "key": "D",
+        "text": "Le cancer du poumon est généralement diagnostiqué précocement en raison de symptômes spécifiques."
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : C. Environ 70 % des cancers pulmonaires sont diagnostiqués au stade métastatique."
+  },
+  {
+    "id": 4,
+    "type": "QCS",
+    "text": "Quel examen biologique est indispensable pour établir le diagnostic de leucémie lymphoïde chronique (LLC) devant une lymphocytose chronique ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Un myélogramme"
+      },
+      {
+        "key": "B",
+        "text": "Une biopsie ganglionnaire"
+      },
+      {
+        "key": "C",
+        "text": "Une biopsie ostéomédullaire"
+      },
+      {
+        "key": "D",
+        "text": "Un immunophénotypage sanguin"
+      }
+    ],
+    "correct": [
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : D. Un immunophénotypage sanguin"
+  },
+  {
+    "id": 5,
+    "type": "QCS",
+    "text": "Devant une suspicion de leucémie aiguë, quel examen est indispensable pour confirmer le diagnostic ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Une hémoculture"
+      },
+      {
+        "key": "B",
+        "text": "Une numération formule sanguine (NFS)"
+      },
+      {
+        "key": "C",
+        "text": "Un myélogramme"
+      },
+      {
+        "key": "D",
+        "text": "Une biopsie ganglionnaire"
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : C. Un myélogramme"
+  },
+  {
+    "id": 6,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes concernant les facteurs environnementaux de risque du cancer du poumon, laquelle est vraie ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "L'amiante est une fibre minérale sans risque pour les poumons."
+      },
+      {
+        "key": "B",
+        "text": "Le radon est un gaz radioactif naturel qui augmente le risque de cancer du poumon après une exposition prolongée."
+      },
+      {
+        "key": "C",
+        "text": "Le risque lié à l'amiante diminue lorsqu'il est associé au tabac."
+      },
+      {
+        "key": "D",
+        "text": "Le radon est un gaz artificiel utilisé dans l'industrie du bâtiment."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Le radon est un gaz radioactif naturel qui augmente le risque de cancer du poumon après une exposition prolongée."
+  },
+  {
+    "id": 7,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes, laquelle est vraie concernant les cancers de l'enfant et de l'adolescent ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ils représentent environ 10 % de l'ensemble des cancers."
+      },
+      {
+        "key": "B",
+        "text": "Ils représentent environ 0,5 % de l'ensemble des cancers."
+      },
+      {
+        "key": "C",
+        "text": "Ils représentent environ 5 % de l'ensemble des cancers."
+      },
+      {
+        "key": "D",
+        "text": "Leur incidence diminue chaque année."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Ils représentent environ 0,5 % de l'ensemble des cancers."
+  },
+  {
+    "id": 8,
+    "type": "QCS",
+    "text": "À propos des cancers pédiatriques en France, quelle proposition est exacte ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "On dénombre environ 20 000 nouveaux cas par an."
+      },
+      {
+        "key": "B",
+        "text": "Le nombre de cancers pédiatriques augmente fortement chaque année."
+      },
+      {
+        "key": "C",
+        "text": "Environ 2 000 nouveaux cas sont diagnostiqués chaque année."
+      },
+      {
+        "key": "D",
+        "text": "Les cancers pédiatriques concernent 1 enfant sur 50."
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : C. Environ 2 000 nouveaux cas sont diagnostiqués chaque année."
+  },
+  {
+    "id": 9,
+    "type": "QCS",
+    "text": "Parmi les cancers de l'enfant de moins de 15 ans, lequel est le plus fréquent ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Les lymphomes"
+      },
+      {
+        "key": "B",
+        "text": "Les tumeurs cérébrales"
+      },
+      {
+        "key": "C",
+        "text": "Les leucémies"
+      },
+      {
+        "key": "D",
+        "text": "Les rétinoblastomes"
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : C. Les leucémies"
+  },
+  {
+    "id": 10,
+    "type": "QCS",
+    "text": "Parmi les cancers bronchopulmonaires suivants, lequel est le plus fréquent ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Carcinome épidermoïde"
+      },
+      {
+        "key": "B",
+        "text": "Adénocarcinome"
+      },
+      {
+        "key": "C",
+        "text": "Carcinome à petites cellules"
+      },
+      {
+        "key": "D",
+        "text": "Carcinome sarcomatoïde"
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Adénocarcinome"
+  },
+  {
+    "id": 11,
+    "type": "QCS",
+    "text": "Concernant le néphroblastome (tumeur de Wilms), quelle proposition est exacte ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Il s'agit de la tumeur rénale la plus fréquente chez l'adulte."
+      },
+      {
+        "key": "B",
+        "text": "Il survient principalement après l'âge de 15 ans."
+      },
+      {
+        "key": "C",
+        "text": "Il s'agit de la tumeur rénale la plus fréquente en pédiatrie."
+      },
+      {
+        "key": "D",
+        "text": "Sa survie globale est inférieure à 50 %."
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : C. Il s'agit de la tumeur rénale la plus fréquente en pédiatrie."
+  },
+  {
+    "id": 12,
+    "type": "QCS",
+    "text": "Quelle proposition est exacte concernant le neuroblastome ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Il s'agit de la tumeur rénale la plus fréquente chez l'enfant."
+      },
+      {
+        "key": "B",
+        "text": "Il survient principalement chez les adolescents de plus de 15 ans."
+      },
+      {
+        "key": "C",
+        "text": "Il est issu des cellules du système nerveux sympathique."
+      },
+      {
+        "key": "D",
+        "text": "Il représente plus de 50 % des cancers pédiatriques."
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : C. Il est issu des cellules du système nerveux sympathique."
+  },
+  {
+    "id": 13,
+    "type": "QCS",
+    "text": "Concernant les caractéristiques et les modalités de réalisation d’une coloscopie, quelle(s) proposition(s) est/sont juste(s) ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "nécessite une préparation du côlon"
+      },
+      {
+        "key": "B",
+        "text": "Est réalisée sous anesthésie locale"
+      },
+      {
+        "key": "C",
+        "text": "ne permet pas de retirer les polypes"
+      },
+      {
+        "key": "D",
+        "text": "nécessite une hospitalisation de plusieurs jours"
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "feedback": "Selon le corrigé fourni : A. nécessite une préparation du côlon"
+  },
+  {
+    "id": 14,
+    "type": "QCS",
+    "text": "Parmi les syndromes suivants, lequel est associé à un risque très élevé de cancer colorectal héréditaire ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Syndrome de Lynch"
+      },
+      {
+        "key": "B",
+        "text": "Diabète de type 2"
+      },
+      {
+        "key": "C",
+        "text": "Hypertension artérielle"
+      },
+      {
+        "key": "D",
+        "text": "Maladie cœliaque"
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Syndrome de Lynch"
+  },
+  {
+    "id": 15,
+    "type": "QCS",
+    "text": "Parmi les facteurs suivants, lequel est reconnu comme un facteur de risque du cancer colorectal",
+    "options": [
+      {
+        "key": "A",
+        "text": "Activité physique régulière"
+      },
+      {
+        "key": "B",
+        "text": "Consommation de fibres alimentaires"
+      },
+      {
+        "key": "C",
+        "text": "Sédentarité"
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : C. Sédentarité"
+  },
+  {
+    "id": 16,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes concernant le dépistage organisé du cancer colorectal, laquelle est vraie ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Il est proposé tous les ans aux personnes de 40 à 74 ans."
+      },
+      {
+        "key": "B",
+        "text": "Il repose sur une coloscopie systématique tous les 2 ans."
+      },
+      {
+        "key": "C",
+        "text": "Il est proposé tous les 2 ans aux personnes âgées de 50 à 74 ans."
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : C. Il est proposé tous les 2 ans aux personnes âgées de 50 à 74 ans."
+  },
+  {
+    "id": 17,
+    "type": "QCS",
+    "text": "Après résection chirurgicale d’un cancer du côlon droit, une chimiothérapie FOLFOX est prescrite pendant 6 mois. Comment qualifie-t-on cette chimiothérapie ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Néoadjuvante"
+      },
+      {
+        "key": "B",
+        "text": "Adjuvante"
+      },
+      {
+        "key": "C",
+        "text": "De première ligne métastatique"
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Adjuvante"
+  },
+  {
+    "id": 18,
+    "type": "QCS",
+    "text": "Quel examen permet de confirmer le diagnostic de cancer colorectal ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Une radiographie abdominale"
+      },
+      {
+        "key": "B",
+        "text": "Une coloscopie totale avec biopsies"
+      },
+      {
+        "key": "C",
+        "text": "Une échographie abdominale seule"
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Une coloscopie totale avec biopsies"
+  },
+  {
+    "id": 19,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes concernant les lymphomes, laquelle est juste ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Les lymphomes représentent environ 10 % des hémopathies malignes."
+      },
+      {
+        "key": "B",
+        "text": "Les lymphomes représentent environ 25 % des hémopathies malignes."
+      },
+      {
+        "key": "C",
+        "text": "Les lymphomes représentent environ 43 % des hémopathies malignes."
+      },
+      {
+        "key": "D",
+        "text": "Les lymphomes représentent environ 70 % des hémopathies malignes."
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : C. Les lymphomes représentent environ 43 % des hémopathies malignes."
+  },
+  {
+    "id": 20,
+    "type": "QCS",
+    "text": "Quel cancer de l'appareil génital féminin est le plus souvent diagnostiqué en France ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cancer du col de l'utérus"
+      },
+      {
+        "key": "B",
+        "text": "Cancer de l'ovaire"
+      },
+      {
+        "key": "C",
+        "text": "Cancer du vagin"
+      },
+      {
+        "key": "D",
+        "text": "Cancer de l'endomètre"
+      }
+    ],
+    "correct": [
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : D. Cancer de l'endomètre"
+  },
+  {
+    "id": 21,
+    "type": "QCM",
+    "text": "Quels sont les effets secondaires possibles d’un traitement par chimiothérapie haute dose (melphalan) et autogreffe",
+    "options": [
+      {
+        "key": "A",
+        "text": "Des nausées"
+      },
+      {
+        "key": "B",
+        "text": "De la fièvre"
+      },
+      {
+        "key": "C",
+        "text": "Le rejet de greffe"
+      },
+      {
+        "key": "D",
+        "text": "Un syndrome hémorragique"
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "D"
+    ],
+    "feedback": "Corrigé complété : A. Des nausées / B. De la fièvre / D. Un syndrome hémorragique. La chimiothérapie à haute dose peut entraîner des nausées, une fièvre notamment infectieuse et un risque hémorragique. Une autogreffe utilise les propres cellules du patient ; le rejet immunologique d’un donneur n’est pas attendu."
+  },
+  {
+    "id": 22,
+    "type": "QCM",
+    "text": "Parmi les propositions suivantes, lesquelles sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Les lymphomes de Hodgkin sont des lymphomes T"
+      },
+      {
+        "key": "B",
+        "text": "Certains lymphomes ont des étiologies infectieuses"
+      },
+      {
+        "key": "C",
+        "text": "Une anémie chez un patient avec un lymphome peut être due à une infiltration médullaire par le lymphome"
+      },
+      {
+        "key": "D",
+        "text": "Les lymphomes sont uniquement localisés au niveau des ganglions"
+      }
+    ],
+    "correct": [
+      "B",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Certains lymphomes ont des étiologies infectieuses / C. Une anémie chez un patient avec un lymphome peut être due à une infiltration médullaire par le lymphome"
+  },
+  {
+    "id": 23,
+    "type": "QCM",
+    "text": "Concernant le neuroblastome chez le nourrisson de moins de 18 mois, quelles sont les propositions exactes ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La tumeur est souvent localisée."
+      },
+      {
+        "key": "B",
+        "text": "Le pronostic est généralement favorable."
+      },
+      {
+        "key": "C",
+        "text": "La tumeur est habituellement très agressive."
+      },
+      {
+        "key": "D",
+        "text": "Une exérèse chirurgicale peut faire partie du traitement."
+      },
+      {
+        "key": "E",
+        "text": "Une polychimiothérapie intensive est systématiquement nécessaire."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : A. La tumeur est souvent localisée. / B. Le pronostic est généralement favorable. / D. Une exérèse chirurgicale peut faire partie du traitement."
+  },
+  {
+    "id": 24,
+    "type": "QCM",
+    "text": "Concernant le bilan diagnostique du neuroblastome, quelles sont les propositions exactes ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Le dosage des catécholamines urinaires est utile au diagnostic."
+      },
+      {
+        "key": "B",
+        "text": "La scintigraphie MIBG permet d'évaluer l'extension métastatique."
+      },
+      {
+        "key": "C",
+        "text": "La biopsie tumorale apporte des informations pronostiques."
+      },
+      {
+        "key": "D",
+        "text": "Le myélogramme peut faire partie du bilan médullaire."
+      },
+      {
+        "key": "E",
+        "text": "Le diagnostic repose uniquement sur une radiographie thoracique."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Le dosage des catécholamines urinaires est utile au diagnostic. / B. La scintigraphie MIBG permet d'évaluer l'extension métastatique. / C. La biopsie tumorale apporte des informations pronostiques. / D. Le myélogramme peut faire partie du bilan médullaire."
+  },
+  {
+    "id": 25,
+    "type": "QCM",
+    "text": "Concernant le néphroblastome, quelles sont les propositions exactes ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Il touche principalement les enfants entre 1 et 5 ans."
+      },
+      {
+        "key": "B",
+        "text": "Une masse abdominale peut révéler la maladie."
+      },
+      {
+        "key": "C",
+        "text": "L'hématurie macroscopique peut être un signe clinique."
+      },
+      {
+        "key": "D",
+        "text": "Il s'agit d'une tumeur cérébrale pédiatrique."
+      },
+      {
+        "key": "E",
+        "text": "L'imagerie participe au diagnostic et au bilan d'extension."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Il touche principalement les enfants entre 1 et 5 ans. / B. Une masse abdominale peut révéler la maladie. / C. L'hématurie macroscopique peut être un signe clinique. / E. L'imagerie participe au diagnostic et au bilan d'extension."
+  },
+  {
+    "id": 26,
+    "type": "QCM",
+    "text": "Concernant la prise en charge du néphroblastome, quelles sont les propositions exactes ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Une chimiothérapie préopératoire est habituellement réalisée."
+      },
+      {
+        "key": "B",
+        "text": "Les objectifs de la chimiothérapie préopératoire incluent la réduction de la masse tumorale."
+      },
+      {
+        "key": "C",
+        "text": "La vincristine fait partie des médicaments pouvant être utilisés."
+      },
+      {
+        "key": "D",
+        "text": "La radiothérapie n'est jamais indiquée."
+      },
+      {
+        "key": "E",
+        "text": "Une néphrectomie peut être réalisée dans le traitement du néphroblastome."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Une chimiothérapie préopératoire est habituellement réalisée. / B. Les objectifs de la chimiothérapie préopératoire incluent la réduction de la masse tumorale. / C. La vincristine fait partie des médicaments pouvant être utilisés. / E. Une néphrectomie peut être réalisée dans le traitement du néphroblastome."
+  },
+  {
+    "id": 27,
+    "type": "QCM",
+    "text": "Concernant les différents types histologiques de cancer bronchique, quelles propositions sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Les cancers bronchiques non à petites cellules (CBNPC) représentent environ 85 % des cancers bronchiques."
+      },
+      {
+        "key": "B",
+        "text": "Les cancers bronchiques à petites cellules (CBPC) représentent environ 50 % des cancers bronchiques."
+      },
+      {
+        "key": "C",
+        "text": "Les adénocarcinomes représentent environ 45 % des cancers bronchiques."
+      },
+      {
+        "key": "D",
+        "text": "Les carcinomes épidermoïdes représentent environ 25 % des cancers bronchiques."
+      }
+    ],
+    "correct": [
+      "A",
+      "C",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Les cancers bronchiques non à petites cellules (CBNPC) représentent environ 85 % des cancers bronchiques. / C. Les adénocarcinomes représentent environ 45 % des cancers bronchiques. / D. Les carcinomes épidermoïdes représentent environ 25 % des cancers bronchiques."
+  },
+  {
+    "id": 28,
+    "type": "QCM",
+    "text": "Concernant les examens réalisés dans le cadre d'un cancer du poumon, quelles propositions sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La biopsie permet de confirmer le diagnostic."
+      },
+      {
+        "key": "B",
+        "text": "La bronchoscopie permet de visualiser les bronches et de réaliser des prélèvements."
+      },
+      {
+        "key": "C",
+        "text": "Le TEP-scan permet de rechercher une extension du cancer."
+      },
+      {
+        "key": "D",
+        "text": "Les EFR permettent de confirmer le diagnostic du cancer."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : A. La biopsie permet de confirmer le diagnostic. / B. La bronchoscopie permet de visualiser les bronches et de réaliser des prélèvements. / C. Le TEP-scan permet de rechercher une extension du cancer."
+  },
+  {
+    "id": 29,
+    "type": "QCM",
+    "text": "Concernant l’immunothérapie dans le cancer du poumon, quelles propositions sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "L’immunothérapie agit en réactivant les défenses immunitaires du patient contre les cellules cancéreuses."
+      },
+      {
+        "key": "B",
+        "text": "Une séance d’immunothérapie peut durer environ 30 minutes."
+      },
+      {
+        "key": "C",
+        "text": "Les effets indésirables sont impossibles avec l’immunothérapie."
+      },
+      {
+        "key": "D",
+        "text": "Une myocardite ou une pneumopathie interstitielle peuvent survenir comme effets secondaires."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : A. L’immunothérapie agit en réactivant les défenses immunitaires du patient contre les cellules cancéreuses. / B. Une séance d’immunothérapie peut durer environ 30 minutes. / D. Une myocardite ou une pneumopathie interstitielle peuvent survenir comme effets secondaires."
+  },
+  {
+    "id": 30,
+    "type": "QCM",
+    "text": "Concernant les leucémies aiguës de l'enfant, quelles sont les deux propositions exactes ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Les leucémies aiguës myéloblastiques (LAM) représentent environ 80 % des leucémies aiguës de l'enfant."
+      },
+      {
+        "key": "B",
+        "text": "Les leucémies aiguës lymphoblastiques (LAL) représentent environ 80 % des leucémies aiguës de l'enfant."
+      },
+      {
+        "key": "C",
+        "text": "La lignée T représente 85 % des LAL."
+      },
+      {
+        "key": "D",
+        "text": "Les leucémies aiguës sont le cancer le plus fréquent chez l'enfant."
+      },
+      {
+        "key": "E",
+        "text": "La radiothérapie est le principal facteur prédisposant aux leucémies aiguës de l'enfant."
+      }
+    ],
+    "correct": [
+      "B",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Les leucémies aiguës lymphoblastiques (LAL) représentent environ 80 % des leucémies aiguës de l'enfant. / D. Les leucémies aiguës sont le cancer le plus fréquent chez l'enfant."
+  },
+  {
+    "id": 31,
+    "type": "QCM",
+    "text": "Concernant les traitements des leucémies aiguës de l'enfant, quelles sont les deux propositions exactes ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Le traitement de la LAL comprend une phase d'induction suivie de consolidations."
+      },
+      {
+        "key": "B",
+        "text": "La durée du traitement d'entretien de la LAL est de 2 à 4 semaines."
+      },
+      {
+        "key": "C",
+        "text": "L'immunothérapie fait partie des traitements modernes utilisés en hématologie pédiatrique."
+      },
+      {
+        "key": "D",
+        "text": "La chirurgie est le traitement principal des leucémies aiguës."
+      },
+      {
+        "key": "E",
+        "text": "La prophylaxie du système nerveux central n'est jamais réalisée."
+      }
+    ],
+    "correct": [
+      "A",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Le traitement de la LAL comprend une phase d'induction suivie de consolidations. / C. L'immunothérapie fait partie des traitements modernes utilisés en hématologie pédiatrique."
+  },
+  {
+    "id": 32,
+    "type": "QCM",
+    "text": "Parmi les propositions suivantes concernant les causes des lymphomes, lesquelles sont vraies",
+    "options": [
+      {
+        "key": "A",
+        "text": "L'infection par le virus Epstein-Barr (EBV) est associée à certains lymphomes."
+      },
+      {
+        "key": "B",
+        "text": "Helicobacter pylori peut être impliqué dans certains lymphomes digestifs."
+      },
+      {
+        "key": "C",
+        "text": "Le VIH augmente le risque de développer un lymphome."
+      },
+      {
+        "key": "D",
+        "text": "Borrelia burgdorferi est exclusivement responsable de leucémies aiguës."
+      },
+      {
+        "key": "E",
+        "text": "Les immunodépressions constituent un facteur favorisant la survenue de lymphomes."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "feedback": "Selon le corrigé fourni : A. L'infection par le virus Epstein-Barr (EBV) est associée à certains lymphomes. / B. Helicobacter pylori peut être impliqué dans certains lymphomes digestifs. / C. Le VIH augmente le risque de développer un lymphome. / E. Les immunodépressions constituent un facteur favorisant la survenue de lymphomes."
+  },
+  {
+    "id": 33,
+    "type": "QCM",
+    "text": "Parmi les propositions suivantes concernant la classification des lymphomes, lesquelles sont vraies",
+    "options": [
+      {
+        "key": "A",
+        "text": "Environ 80 % des lymphomes sont d'origine B."
+      },
+      {
+        "key": "B",
+        "text": "Environ 20 % des lymphomes sont d'origine T."
+      },
+      {
+        "key": "C",
+        "text": "Les lymphomes T sont plus fréquents que les lymphomes B."
+      },
+      {
+        "key": "D",
+        "text": "Les lymphomes T sont généralement plus rares mais plus agressifs."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Environ 80 % des lymphomes sont d'origine B. / B. Environ 20 % des lymphomes sont d'origine T. / D. Les lymphomes T sont généralement plus rares mais plus agressifs."
+  },
+  {
+    "id": 34,
+    "type": "QCM",
+    "text": "Parmi les lymphomes B suivants, lesquels sont considérés comme agressifs ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lymphome folliculaire"
+      },
+      {
+        "key": "B",
+        "text": "Lymphome de Burkitt"
+      },
+      {
+        "key": "C",
+        "text": "Lymphome à grandes cellules B"
+      },
+      {
+        "key": "D",
+        "text": "Lymphome de la zone marginale"
+      },
+      {
+        "key": "E",
+        "text": "Lymphome à cellules du manteau"
+      }
+    ],
+    "correct": [
+      "B",
+      "C",
+      "E"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Lymphome de Burkitt / C. Lymphome à grandes cellules B / E. Lymphome à cellules du manteau"
+  },
+  {
+    "id": 35,
+    "type": "QCM",
+    "text": "Parmi les propositions suivantes concernant le lymphome hodgkinien, lesquelles sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Il représente environ 15 % des lymphomes."
+      },
+      {
+        "key": "B",
+        "text": "Il représente environ 80 % des lymphomes."
+      },
+      {
+        "key": "C",
+        "text": "Il présente deux pics d'incidence au cours de la vie."
+      },
+      {
+        "key": "D",
+        "text": "Il touche exclusivement les sujets âgés."
+      },
+      {
+        "key": "E",
+        "text": "Son pronostic est généralement favorable lorsqu'il est correctement traité."
+      }
+    ],
+    "correct": [
+      "A",
+      "C",
+      "E"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Il représente environ 15 % des lymphomes. / C. Il présente deux pics d'incidence au cours de la vie. / E. Son pronostic est généralement favorable lorsqu'il est correctement traité."
+  },
+  {
+    "id": 36,
+    "type": "QCM",
+    "text": "Un lymphome peut se développer dans différentes parties de l'organisme. Parmi les propositions suivantes, quelles sont les localisations possibles d'une atteinte lymphomateuse ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Les ganglions lymphatiques"
+      },
+      {
+        "key": "B",
+        "text": "La rate"
+      },
+      {
+        "key": "C",
+        "text": "Le système nerveux central"
+      },
+      {
+        "key": "D",
+        "text": "La peau"
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Les ganglions lymphatiques / B. La rate / C. Le système nerveux central / D. La peau"
+  },
+  {
+    "id": 37,
+    "type": "QCM",
+    "text": "Parmi les manifestations cliniques suivantes, lesquelles peuvent être observées chez un patient atteint d'un lymphome ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Adénopathies"
+      },
+      {
+        "key": "B",
+        "text": "Splénomégalie"
+      },
+      {
+        "key": "C",
+        "text": "Perte de poids inexpliquée"
+      },
+      {
+        "key": "D",
+        "text": "Sueurs nocturnes"
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Adénopathies / B. Splénomégalie / C. Perte de poids inexpliquée / D. Sueurs nocturnes"
+  },
+  {
+    "id": 38,
+    "type": "QCM",
+    "text": "Parmi les propositions suivantes concernant le traitement des lymphomes, lesquelles sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La chirurgie constitue le traitement de référence de tous les lymphomes."
+      },
+      {
+        "key": "B",
+        "text": "La radiothérapie peut être utilisée dans certains lymphomes hodgkiniens localisés."
+      },
+      {
+        "key": "C",
+        "text": "L'immuno-chimiothérapie est systématique pour les lymphomes agressifs."
+      },
+      {
+        "key": "D",
+        "text": "Les lymphomes indolents sont toujours traités dès le diagnostic."
+      },
+      {
+        "key": "E",
+        "text": "Le traitement doit être adapté à l'état général du patient."
+      }
+    ],
+    "correct": [
+      "B",
+      "C",
+      "E"
+    ],
+    "feedback": "Selon le corrigé fourni : B. La radiothérapie peut être utilisée dans certains lymphomes hodgkiniens localisés. / C. L'immuno-chimiothérapie est systématique pour les lymphomes agressifs. / E. Le traitement doit être adapté à l'état général du patient."
+  },
+  {
+    "id": 39,
+    "type": "QCM",
+    "text": "Quels cancers font actuellement l'objet d'un dépistage organisé au niveau national en France",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cancer du col de l'utérus"
+      },
+      {
+        "key": "B",
+        "text": "Cancer de la prostate"
+      },
+      {
+        "key": "C",
+        "text": "Cancer du sein"
+      },
+      {
+        "key": "D",
+        "text": "Cancer colorectal"
+      }
+    ],
+    "correct": [
+      "A",
+      "C",
+      "D"
+    ],
+    "feedback": "Corrigé rectifié : A. Cancer du col de l'utérus / C. Cancer du sein / D. Cancer colorectal. Les programmes nationaux de dépistage organisé concernés sont ceux du cancer du col de l’utérus, du sein et colorectal. Le dépistage de la prostate ne relève pas de ces programmes."
+  },
+  {
+    "id": 40,
+    "type": "QCM",
+    "text": "Concernant les traitements du myélome multiple, quelles sont les propositions exactes ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Le melphalan est un agent alkylant qui inhibe l'ADN et entraîne la mort cellulaire."
+      },
+      {
+        "key": "B",
+        "text": "L'autogreffe repose sur l'utilisation de cellules souches hématopoïétiques du patient."
+      },
+      {
+        "key": "C",
+        "text": "Le bortézomib (Velcade®) est un inhibiteur du protéasome."
+      },
+      {
+        "key": "D",
+        "text": "Le lénalidomide (Revlimid®) appartient à la famille des IMiDs.."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Le melphalan est un agent alkylant qui inhibe l'ADN et entraîne la mort cellulaire. / B. L'autogreffe repose sur l'utilisation de cellules souches hématopoïétiques du patient. / C. Le bortézomib (Velcade®) est un inhibiteur du protéasome. / D. Le lénalidomide (Revlimid®) appartient à la famille des IMiDs.."
+  }
+]
